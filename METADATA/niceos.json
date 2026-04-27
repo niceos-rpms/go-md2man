@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:cpuguy83:go-md2man:*:*:*:*:*:*:*:*",
+      "reason": "github cpuguy83/go-md2man"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:go-md2man:go-md2man:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "go >= 1.11",
+      "which"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/go-md2man@2.0.7-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "972ce6a1194ebc8401149458945a704b90ece3a8e4e9e89e5cc3e747611ebf97",
+  "metadata_format": 2,
+  "package_dir": "go-md2man",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/go-md2man.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "go-md2man-2.0.7.tar.gz",
+        "gost12": "3a9b895f436e4795ceda21dd478c36890c7a21799b44b42df68c1a4c95ace88f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "go-md2man-2.0.7.tar.gz",
+        "remote_url": null,
+        "sha256": "ca3a5b57e2c01759f5a00ad2a578d034c5370fae9aa7a6c3af5648b2fc802a92",
+        "size": 11337,
+        "token": "go-md2man-2.0.7.tar.gz",
+        "wanted": "go-md2man-2.0.7.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.7-1",
+    "gost12": "97fa23d28e39c7cf9438f303f5c6b17fd56257e92a401c997e6f23fc56b94f06",
+    "license": "MIT",
+    "name_tag": "go-md2man",
+    "preprocessed_sha256": "6c322c0eb6237e4e57f0026cab29c9b8b77a84caa74f0d427ecb121c41113c3b",
+    "release": "1",
+    "sha256": "7769e196edf819bd7e93f6a6592e19bb1ea10758501ac3fd23dc9aa58eeb1d28",
+    "summary": "Convert Markdown to roff using Go",
+    "url": "https://github.com/cpuguy83/go-md2man",
+    "version": "2.0.7"
+  },
+  "upstream_hints": {
+    "github": [
+      "cpuguy83/go-md2man"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

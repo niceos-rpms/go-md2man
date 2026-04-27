@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "go-md2man-2.0.7.tar.gz",
+      "gost12": "3a9b895f436e4795ceda21dd478c36890c7a21799b44b42df68c1a4c95ace88f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "go-md2man-2.0.7.tar.gz",
+      "remote_url": null,
+      "sha256": "ca3a5b57e2c01759f5a00ad2a578d034c5370fae9aa7a6c3af5648b2fc802a92",
+      "size": 11337,
+      "token": "go-md2man-2.0.7.tar.gz",
+      "wanted": "go-md2man-2.0.7.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "go-md2man",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.0.7-1",
+    "name": "go-md2man",
+    "release": "1",
+    "version": "2.0.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "go-md2man.spec",
+    "gost12": "97fa23d28e39c7cf9438f303f5c6b17fd56257e92a401c997e6f23fc56b94f06",
+    "preprocessed_sha256": "6c322c0eb6237e4e57f0026cab29c9b8b77a84caa74f0d427ecb121c41113c3b",
+    "sha256": "7769e196edf819bd7e93f6a6592e19bb1ea10758501ac3fd23dc9aa58eeb1d28"
+  }
+}

@@ -1,0 +1,11 @@
+# go-md2man
+
+RPM package source repository for NiceOS.
+
+- Package: `go-md2man`
+- EVR: `2.0.7-1`
+- Summary: Convert Markdown to roff using Go
+- Layout: `SPECS/`, `SOURCES/`, `METADATA/`, `SBOM/`
+- Large upstream source archives are intentionally not stored in this Git repository.
+- Source integrity is described by `SOURCES/sources.lock.json`, `SOURCES/sources.sha256` and `SOURCES/sources.gost` when available.
+

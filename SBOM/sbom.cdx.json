@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cpuguy83/go-md2man"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "go-md2man",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "go-md2man"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7769e196edf819bd7e93f6a6592e19bb1ea10758501ac3fd23dc9aa58eeb1d28"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "972ce6a1194ebc8401149458945a704b90ece3a8e4e9e89e5cc3e747611ebf97"
+        }
+      ],
+      "purl": "pkg:rpm/go-md2man@2.0.7-1",
+      "type": "library",
+      "version": "2.0.7-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ca3a5b57e2c01759f5a00ad2a578d034c5370fae9aa7a6c3af5648b2fc802a92"
+        }
+      ],
+      "name": "go-md2man-2.0.7.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "go-md2man-2.0.7.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "go-md2man-2.0.7.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cpuguy83/go-md2man"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "go-md2man",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "go-md2man"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7769e196edf819bd7e93f6a6592e19bb1ea10758501ac3fd23dc9aa58eeb1d28"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "972ce6a1194ebc8401149458945a704b90ece3a8e4e9e89e5cc3e747611ebf97"
+        }
+      ],
+      "purl": "pkg:rpm/go-md2man@2.0.7-1",
+      "type": "library",
+      "version": "2.0.7-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
